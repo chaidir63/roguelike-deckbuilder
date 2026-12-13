@@ -159,11 +159,14 @@ export function intentText(foe) {
 }
 
 export function playCardOn(run, handIndex, enemyIndex) {
+  if (run.screen !== "battle") return false;
   const cardId = run.deck.hand[handIndex];
   const card = CARDS[cardId];
   if (!card || run.energy < card.cost) return false;
   const target = run.enemies[enemyIndex];
-  if ((card.kind === "attack" || card.kind === "attackTwice" || card.kind === "attackThorns") && !target) return false;
+  const needsTarget = card.kind === "attack" || card.kind === "attackTwice"
+    || card.kind === "attackThorns" || card.kind === "attackBlock";
+  if (needsTarget && !target) return false;
   run.energy -= card.cost;
   run.deck.playCard(handIndex);
   run.selectedCard = -1;
