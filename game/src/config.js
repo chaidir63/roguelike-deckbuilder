@@ -108,9 +108,3 @@ export const BOSS_NODE = { id: "boss", kind: "boss", label: "Blight Bramble", x:
 
 export const ROW_Y = [180, 345, 500];
 export const BOSS_Y = 620;
-
-export function nodePosition(node) {
-  if (node.id === "boss") return { x: BOSS_NODE.x, y: BOSS_Y };
-  const row = MAP_ROWS.findIndex((r) => r.some((n) => n.id === node.id));
-  return { x: node.x, y: ROW_Y[row] };
-}

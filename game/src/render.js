@@ -1,8 +1,8 @@
 // Everything Sunlit Garden draws. layout() computes every clickable rect
 // from the run state, so the input layer and the painter can never drift
 // apart; draw() paints the current screen on top of a bright garden.
-import { BOSS_NODE, CARDS, MAP_LINKS, MAP_ROWS, PALETTE, ROW_Y, BOSS_Y, nodePosition } from "./config.js";
-import { findNode, intentText, mapNodeState } from "./world.js";
+import { BOSS_NODE, CARDS, MAP_LINKS, MAP_ROWS, PALETTE, ROW_Y, BOSS_Y } from "./config.js";
+import { findNode, intentText, mapNodeState, nodePosition } from "./world.js";
 
 const CARD_W = 150;
 const CARD_H = 168;

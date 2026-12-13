@@ -4,7 +4,7 @@
 import { VIEW } from "./config.js";
 import { handleClick, handleKey } from "./input.js";
 import { draw } from "./render.js";
-import { stagedRun } from "./shots.js";
+import { stagedRun } from "./staging.js";
 import { buildRun } from "./world.js";
 
 const canvas = document.getElementById("game");

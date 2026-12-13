@@ -3,8 +3,8 @@
 // and the current fight (enemies, block, energy, turn). The renderer and
 // the input layer read this object; only the functions here change it.
 import {
-  BOSS_NODE, CARDS, ENEMIES, ENERGY_PER_TURN, HAND_SIZE, MAP_LINKS,
-  MAP_ROWS, REWARD_POOL, START_GOLD, START_HP, nodePosition,
+  BOSS_NODE, BOSS_Y, CARDS, ENEMIES, ENERGY_PER_TURN, HAND_SIZE, MAP_LINKS,
+  MAP_ROWS, REWARD_POOL, ROW_Y, START_GOLD, START_HP,
 } from "./config.js";
 import { Deck } from "./deck.js";
 import { makeRng } from "./random.js";
@@ -53,6 +53,13 @@ export function findNode(id) {
     if (found) return found;
   }
   return null;
+}
+
+// Where a map node sits on the screen: its own x, its row's height.
+export function nodePosition(node) {
+  if (node.id === "boss") return { x: BOSS_NODE.x, y: BOSS_Y };
+  const rowIndex = MAP_ROWS.findIndex((row) => row.some((room) => room.id === node.id));
+  return { x: node.x, y: ROW_Y[rowIndex] };
 }
 
 export function mapNodeState(run, node) {
