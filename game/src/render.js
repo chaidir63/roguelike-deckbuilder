@@ -219,13 +219,13 @@ function drawCard(ctx, cardId, x, y, w, h, opts = {}) {
   roundRect(ctx, x + 10, y + 48, w - 20, 52, 8);
   ctx.fill();
   drawGlyph(ctx, card.glyph, x + w / 2, y + 74, 40, "#fff8e7");
-  // Name and text.
+  // Name and text, kept clear of the card's bottom edge.
   ctx.fillStyle = PALETTE.ink;
   ctx.font = "bold 17px system-ui, sans-serif";
-  ctx.fillText(card.name, x + w / 2, y + 122);
+  ctx.fillText(card.name, x + w / 2, y + 118);
   ctx.fillStyle = PALETTE.inkSoft;
   ctx.font = "14px system-ui, sans-serif";
-  wrapText(ctx, card.text, x + w / 2, y + 144, w - 20, 17);
+  wrapText(ctx, card.text, x + w / 2, y + 140, w - 20, 15);
   ctx.restore();
 }
 
@@ -295,14 +295,14 @@ function drawEnemies(ctx, run, lay) {
     ctx.fillStyle = PALETTE.ink;
     ctx.fillText(intent, foe.x, foe.y - 105);
     drawCreature(ctx, foe);
-    // Name, health bar, block and thorns.
+    // Name, health bar, block and thorns, each on its own line.
     ctx.font = "bold 16px system-ui, sans-serif";
     ctx.fillStyle = PALETTE.ink;
-    ctx.fillText(foe.name, foe.x, foe.y + 62);
-    roundRect(ctx, foe.x - 45, foe.y + 76, 90, 12, 6);
+    ctx.fillText(foe.name, foe.x, foe.y + 58);
+    roundRect(ctx, foe.x - 45, foe.y + 72, 90, 12, 6);
     ctx.fillStyle = "rgba(46,61,31,0.25)";
     ctx.fill();
-    roundRect(ctx, foe.x - 45, foe.y + 76, 90 * Math.max(0, foe.hp / foe.maxHp), 12, 6);
+    roundRect(ctx, foe.x - 45, foe.y + 72, 90 * Math.max(0, foe.hp / foe.maxHp), 12, 6);
     ctx.fillStyle = "#e4572e";
     ctx.fill();
     ctx.font = "13px system-ui, sans-serif";

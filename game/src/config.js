@@ -37,6 +37,7 @@ export const CARDS = {
   bumbleRush: { name: "Bumble Rush", cost: 1, kind: "attackTwice", amount: 3, text: "Deal 3 damage twice.", glyph: "bee", color: "#e8a91c" },
   seedBomb: { name: "Seed Bomb", cost: 2, kind: "attackAll", amount: 4, text: "Deal 4 damage to ALL enemies.", glyph: "seed", color: "#7a5c2e" },
   brambleTrap: { name: "Bramble Trap", cost: 1, kind: "attackThorns", amount: 5, text: "Deal 5 damage. Foe takes 3 on attack.", glyph: "trap", color: "#8a4b8f" },
+  thornBloom: { name: "Thorn Bloom", cost: 1, kind: "attackBlock", amount: 0, text: "Deal damage equal to your Block.", glyph: "thorn", color: "#c94f6d" },
   vineShield: { name: "Vine Shield", cost: 1, kind: "block", amount: 7, text: "Gain 7 Block.", glyph: "leaf", color: "#3f9e4d" },
   deepRoots: { name: "Deep Roots", cost: 1, kind: "blockDraw", amount: 5, text: "Gain 5 Block. Draw 1 card.", glyph: "root", color: "#6b4a2f" },
   photosynthesis: { name: "Photosynthesis", cost: 0, kind: "energy", amount: 2, text: "Gain 2 Sunlight.", glyph: "sun", color: "#f08c00" },
@@ -53,7 +54,7 @@ export const STARTER_DECK = [
 ];
 
 export const REWARD_POOL = [
-  "bumbleRush", "seedBomb", "brambleTrap", "deepRoots", "dewdrop",
+  "bumbleRush", "seedBomb", "brambleTrap", "thornBloom", "deepRoots", "dewdrop",
   "sunbeam", "vineShield", "pollinate", "thornLash", "photosynthesis",
 ];
 

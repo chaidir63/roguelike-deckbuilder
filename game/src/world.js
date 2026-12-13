@@ -216,6 +216,11 @@ function resolveCard(run, card, target) {
     damageEnemy(run, target, card.amount);
     if (target.hp > 0) target.thorns += 3;
   }
+  if (card.kind === "attackBlock") {
+    // Thorn Bloom: your Block becomes the damage — the combo that makes
+    // Vine Shield and Deep Roots attack cards too.
+    damageEnemy(run, target, run.block);
+  }
   if (card.kind === "block") {
     run.block += card.amount;
     addFloater(run, 640, 620, `+${card.amount} Block`, "#3f9e4d");

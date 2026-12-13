@@ -11,7 +11,7 @@ Sunlit Garden — a bright daylight roguelike deckbuilder. No fog, no black: eve
 - **Deck, hand, Sunlight.** Start with 11 cards, draw 5 a turn, spend Sunlight (3 a turn) to play them. Photosynthesis grows more Sunlight; Pollinate draws deeper.
 - **Enemies with readable intents.** Every foe shows its next move above its head — attack for N, block, or grow stronger — so you plan around the hit that is coming, not the one that already landed.
 - **A map that ends the run.** Three rows of branching rooms (battles, elites, rest glades, seed caches) lead to the boss, the Blight Bramble. Beat it and the run ends in victory.
-- **Runs differ because draws differ.** After every victory you pick 1 of 3 new cards — Seed Bomb, Bumble Rush, Bramble Trap, Deep Roots, Dewdrop and more — so no two decks play the same.
+- **Runs differ because draws differ.** After every victory you pick 1 of 3 new cards — Seed Bomb, Bumble Rush, Bramble Trap, Thorn Bloom, Deep Roots, Dewdrop and more — so no two decks play the same. Cards combine: Vine Shield builds the Block that Thorn Bloom turns into damage, and Bramble Trap punishes every foe that attacks.
 - **Feel.** Cards snap into place, damage numbers float up off the foe, thorns bite back when a foe attacks, and the turn ends exactly when you press End Turn.
 
 ## Run it

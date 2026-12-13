@@ -44,7 +44,7 @@ export function stagedRun(shot, seed) {
     enterRoom(run, "a1");
     playCardOn(run, 0, 0);
     endTurn(run);
-    forceHand(run, ["seedBomb", "bumbleRush", "vineShield", "deepRoots", "thornLash", "dewdrop"]);
+    forceHand(run, ["seedBomb", "bumbleRush", "vineShield", "deepRoots", "thornLash", "thornBloom"]);
     run.energy = 3;
     run.block = 7;
     run.enemies[0].hp = Math.max(1, run.enemies[0].hp - 6);
