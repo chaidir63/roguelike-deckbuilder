@@ -144,10 +144,10 @@ export function pickIntent(run, foe) {
 
 export function intentText(foe) {
   const bonus = foe.strength;
-  if (foe.intent.kind === "attack") return `⚔ ${foe.intent.amount + bonus}`;
-  if (foe.intent.kind === "attackTwice") return `⚔ ${foe.intent.amount + bonus}×2`;
-  if (foe.intent.kind === "block") return `🛡 ${foe.intent.amount}`;
-  if (foe.intent.kind === "grow") return `▲ +${foe.intent.amount} STR`;
+  if (foe.intent.kind === "attack") return `ATK ${foe.intent.amount + bonus}`;
+  if (foe.intent.kind === "attackTwice") return `ATK ${foe.intent.amount + bonus} x2`;
+  if (foe.intent.kind === "block") return `BLOCK ${foe.intent.amount}`;
+  if (foe.intent.kind === "grow") return `STR +${foe.intent.amount}`;
   return "";
 }
 

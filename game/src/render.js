@@ -411,9 +411,9 @@ function drawMap(ctx, run, lay) {
   ctx.fillStyle = PALETTE.inkSoft;
   ctx.font = "16px system-ui, sans-serif";
   ctx.fillText(run.message, 640, 112);
-  // Links.
-  ctx.strokeStyle = "rgba(46,61,31,0.45)";
-  ctx.lineWidth = 3;
+  // Links, drawn strong enough to read at a glance.
+  ctx.strokeStyle = "rgba(46,61,31,0.65)";
+  ctx.lineWidth = 4;
   const byId = {};
   [...MAP_ROWS.flat(), BOSS_NODE].forEach((n) => { byId[n.id] = nodePosition(n); });
   Object.entries(MAP_LINKS).forEach(([from, tos]) => {
